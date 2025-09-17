@@ -1,0 +1,65 @@
+/* Deixa tudo centralizado */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #ffc0cb;
+}
+
+.jogo {
+  text-align: center;
+}
+
+/* Tabuleiro 3x3 */
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 5px;
+  margin-top: 20px;
+}
+
+.b {
+  width: 100px;
+  height: 100px;
+  background-color: #fff;
+  border: 2px solid #333;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.b:hover {
+  background-color: #ffe4ec;
+}
+
+.b.vencedor {
+  background-color: #aaffaa;
+}
+
+/* Botão */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 8px;
+  border: none;
+  background-color: #ff69b4;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #ff85c1;
+}
+
+#status {
+  margin-top: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+
+  <!-- Ícone na aba do navegador -->
+  <link rel="icon" href="favicon.png" type="image/png">
+
+  <!-- Arquivo de estilo -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Manifesto para PWA -->
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="jogo">
+    <h1>Jogo da Velha da Analu</h1>
+
+    <!-- Mostrando ícone dentro do site -->
+    <img src="icons/icon-192.png" alt="Ícone do jogo" width="80">
+
+    <!-- Tabuleiro -->
+    <div class="tabuleiro" id="tabuleiro">
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+      <div class="b"></div>
+    </div>
+
+    <!-- Status e botão -->
+    <p id="status"></p>
+    <button id="reiniciar">Reiniciar</button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>
